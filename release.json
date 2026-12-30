@@ -1,28 +1,28 @@
 {
  "files": [
   {
-   "name": "Build/rive-0854f93d56cc504e.data",
+   "name": "Build/rive-9c40a601c13618d8.data",
    "count": 6,
-   "size": 173789496,
-   "sha": "0f791558e54a102a04005dbb0d650b6de5e7c6cdcf183387973373cdc719ed07"
+   "size": 179162324,
+   "sha": "2d10657fdc95ba65b72e642c1d5784c9e65557125ca27d9d15255b9108aa2995"
   },
   {
-   "name": "Build/rive-0854f93d56cc504e.framework.js",
+   "name": "Build/rive-9c40a601c13618d8.framework.js",
    "count": 1,
    "size": 345993,
    "sha": "73d5112eef506b70193dab45992d88b254879dd92937ff59efb60875e3f25796"
   },
   {
-   "name": "Build/rive-0854f93d56cc504e.loader.js",
+   "name": "Build/rive-9c40a601c13618d8.loader.js",
    "count": 1,
    "size": 28192,
-   "sha": "f7450b30432742660af2ea80290b9123c470cbbdb523cf8f411218f74ea56f48"
+   "sha": "62c9891832096ce9a99d71a84fc29dee635a7a314dac4415e6d15c82d89e3674"
   },
   {
-   "name": "Build/rive-0854f93d56cc504e.wasm",
+   "name": "Build/rive-9c40a601c13618d8.wasm",
    "count": 2,
-   "size": 39986777,
-   "sha": "004092ae17536bd221e879f7e03d2d46a84b621049aa3ef4d9e21146de22df92"
+   "size": 40059856,
+   "sha": "097402b47048ddb20dde8f26b56fdf1260fd97e746cdf11c0b9681dcba757d0e"
   },
   {
    "name": "StreamingAssets/Corps/038.bin",
@@ -645,26 +645,26 @@
   {
    "name": "index.html",
    "count": 1,
-   "size": 1652,
-   "sha": "c6f79c7d3f46d2e13826c0160f77bf4fac41d36cac2e06c00e8f628162c019b9"
+   "size": 1660,
+   "sha": "c7d5660d2e1118e299f336a34aaec0ad7bb66099e047cb2aef66d36136ea5524"
+  },
+  {
+   "name": "pacte.webp",
+   "count": 1,
+   "size": 483118,
+   "sha": "ac300fd4e15bf2fe5daa926fa754dfc455db93d5d0a8cfb5b3803928dd8f7cff"
   },
   {
    "name": "port.css",
    "count": 1,
-   "size": 2529,
-   "sha": "b0ccbcc2f51ac7ea089622fd65f58259d71b5806b713fe80fd3a009932a32f1d"
+   "size": 2737,
+   "sha": "5268af8153788367de0721c9a287b1ead3cb489de3080689e03c785b5f41e8b2"
   },
   {
    "name": "port.js",
    "count": 1,
-   "size": 2875,
-   "sha": "d5b4255c38f54ca82dc861775f6fdcf76f25d4e7e4b6a884340c4aecd7338eaf"
-  },
-  {
-   "name": "rive.webp",
-   "count": 1,
-   "size": 165164,
-   "sha": "1870e7b6033e820bc0bbac4849c0f63970fe32a7a2063f36eedb0abf80d527c9"
+   "size": 3268,
+   "sha": "b21c7428210b4bbb8f93790299fb201850d612a61969f196b9c0a039e22b9fbe"
   },
   {
    "name": "sceau.svg",
@@ -673,5 +673,5 @@
    "sha": "7475922d6920aadb34fcdde5f3fb4720fd3b857b0e3c49ba9e39b9fb2ba56dae"
   }
  ],
- "base": "Build/rive-0854f93d56cc504e"
+ "base": "Build/rive-9c40a601c13618d8"
 }

@@ -79,3 +79,12 @@ $("go").onclick=async()=>{
     fail("Le chargement a été interrompu. Réessaie avec une connexion stable.");
   }
 };
+
+// Synchroniser le curseur Unity quand un clic arrive sans survol préalable.
+canvas.addEventListener("mousedown",event=>{
+  if(!started||event.button!==0||document.pointerLockElement)return;
+  canvas.dispatchEvent(new MouseEvent("mousemove",{
+    bubbles:true,view:window,clientX:event.clientX,clientY:event.clientY,
+    screenX:event.screenX,screenY:event.screenY,buttons:0
+  }));
+},true);
