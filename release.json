@@ -1,0 +1,677 @@
+{
+ "files": [
+  {
+   "name": "Build/rive-edeb02cbcc4b1d83.data",
+   "count": 6,
+   "size": 173781044,
+   "sha": "4236eef7547408d9ecee4644a597855a047fbaef05c37b10a89a41f2c3b2c4d2"
+  },
+  {
+   "name": "Build/rive-edeb02cbcc4b1d83.framework.js",
+   "count": 1,
+   "size": 345993,
+   "sha": "73d5112eef506b70193dab45992d88b254879dd92937ff59efb60875e3f25796"
+  },
+  {
+   "name": "Build/rive-edeb02cbcc4b1d83.loader.js",
+   "count": 1,
+   "size": 28192,
+   "sha": "657bc782ab56168af3ebcf43616531c56d3681e55e5d73bcc2e324d653f54017"
+  },
+  {
+   "name": "Build/rive-edeb02cbcc4b1d83.wasm",
+   "count": 2,
+   "size": 39963754,
+   "sha": "dfc7f80a1a01740ddeadaa30eae8dab3861fec20a2a85634c9443cdeac80224f"
+  },
+  {
+   "name": "StreamingAssets/Corps/038.bin",
+   "count": 1,
+   "size": 5067799,
+   "sha": "d8e5f5cc90088720f58d13ef68a65b13eb961c8ac4b26a738f160ff71e719ee7"
+  },
+  {
+   "name": "StreamingAssets/Corps/039.bin",
+   "count": 1,
+   "size": 5897767,
+   "sha": "4ab306aa276a45e3af3d4d900dc4a2920542ff61a74f84f92f0dbee631a4b0f0"
+  },
+  {
+   "name": "StreamingAssets/Corps/040.bin",
+   "count": 1,
+   "size": 5661053,
+   "sha": "6b517fad59ef3be12346c054dfff3207921742d0d2fdfdd946184dc24558a7cd"
+  },
+  {
+   "name": "StreamingAssets/Corps/041.bin",
+   "count": 1,
+   "size": 5701430,
+   "sha": "98a0ce5d135ca1fd6bcd13fe807d02d6f0a454e6906a17ecdff2f9d497163940"
+  },
+  {
+   "name": "StreamingAssets/Corps/042.bin",
+   "count": 1,
+   "size": 4916693,
+   "sha": "0bc0c6b340a90ea4cb6412f986aa805f65ff08d162dbee6b24226fa9e7081647"
+  },
+  {
+   "name": "StreamingAssets/Corps/043.bin",
+   "count": 1,
+   "size": 6034926,
+   "sha": "bd46c71f59432cc439a83eb94cd8a4ee12966fba868aa000a3ebf2b91db944e0"
+  },
+  {
+   "name": "StreamingAssets/Corps/044.bin",
+   "count": 1,
+   "size": 5510566,
+   "sha": "f2c166b009e57ec5ab788847b6c953a256b4251e95d472e82c1842ab25851794"
+  },
+  {
+   "name": "StreamingAssets/Corps/045.bin",
+   "count": 1,
+   "size": 4484245,
+   "sha": "08a417caf0155e7605814d4289926e3398b4903bf3e30d33e42e856e804bf5b5"
+  },
+  {
+   "name": "StreamingAssets/Corps/046.bin",
+   "count": 1,
+   "size": 4801285,
+   "sha": "ebf4caaf04344a80efed5d067d46d6ce0a5e72fefea230bbb9c9db48339e05c0"
+  },
+  {
+   "name": "StreamingAssets/Corps/047.bin",
+   "count": 1,
+   "size": 4785876,
+   "sha": "4edc02898667f5be356c995662e658cf7579812cf2af29fbc1600ccb14aa7cf6"
+  },
+  {
+   "name": "StreamingAssets/Corps/048.bin",
+   "count": 1,
+   "size": 4521951,
+   "sha": "90b54bfbaa90b558b382e858bc787f0323f29e0670f16c02d73da1d0b12ee916"
+  },
+  {
+   "name": "StreamingAssets/Corps/049.bin",
+   "count": 1,
+   "size": 5340385,
+   "sha": "4c8d66352e29136c7d3bc59a720b0792a259187d6624f39d48b53975bb824d28"
+  },
+  {
+   "name": "StreamingAssets/Corps/050.bin",
+   "count": 1,
+   "size": 5833490,
+   "sha": "96f67e9d2d7c8e3316672cb4831987de07e3b0d11f971f7386fb8ceb5ffcd3cd"
+  },
+  {
+   "name": "StreamingAssets/Corps/051.bin",
+   "count": 1,
+   "size": 4906388,
+   "sha": "bf8fd7936c6bb0bbd3af37193a50e1a2aff645afd5af18aa9b9a01c64aef6110"
+  },
+  {
+   "name": "StreamingAssets/Corps/052.bin",
+   "count": 1,
+   "size": 5631530,
+   "sha": "a429cb90295ff9ccca4a006d5f54be839bcea4772a6d570147e13180fc237435"
+  },
+  {
+   "name": "StreamingAssets/Corps/053.bin",
+   "count": 1,
+   "size": 4859600,
+   "sha": "28ffe9a7d1785033b22e16a2f063d0a329820284c482242081d638f920e4d26a"
+  },
+  {
+   "name": "StreamingAssets/Corps/054.bin",
+   "count": 1,
+   "size": 5719128,
+   "sha": "d3466df9040dee06c6848fde5fc3ea78affb187752df4a24d630069d4894d692"
+  },
+  {
+   "name": "StreamingAssets/Corps/055.bin",
+   "count": 1,
+   "size": 4393220,
+   "sha": "fc78f4b03ce8ca32a90841f9118f989772c2337b7f418ec650ae5dd7ce5c9dfc"
+  },
+  {
+   "name": "StreamingAssets/Corps/056.bin",
+   "count": 1,
+   "size": 5688991,
+   "sha": "6e88564304273497fec9c172c5efec9c2b5a50e53346d9c03b18017ea6e599f4"
+  },
+  {
+   "name": "StreamingAssets/Corps/057.bin",
+   "count": 1,
+   "size": 5114586,
+   "sha": "6044aec9f1730f1a2127e3c66c037e3dfb54682401b8d0fa5e07b81fb586601a"
+  },
+  {
+   "name": "StreamingAssets/Corps/058.bin",
+   "count": 1,
+   "size": 6008212,
+   "sha": "3b8cf20a1a23f635cc8ba13b526c7fdfd576f7e617dec7f0c1af0b7a43fe002a"
+  },
+  {
+   "name": "StreamingAssets/Corps/059.bin",
+   "count": 1,
+   "size": 5002352,
+   "sha": "b757a603343ff710e73de993027bce9cce03bedb25b3b1dc976963550ee8443b"
+  },
+  {
+   "name": "StreamingAssets/Corps/060.bin",
+   "count": 1,
+   "size": 6215813,
+   "sha": "ee358adff819b85084b1d01686af4e895e6f00aa705ee9d7786541933b89f4f4"
+  },
+  {
+   "name": "StreamingAssets/Corps/061.bin",
+   "count": 1,
+   "size": 5098684,
+   "sha": "f9a172d5c51d96e40e47c35a93484c87e12718a1767c1fa981c477da8bcca6ff"
+  },
+  {
+   "name": "StreamingAssets/Corps/062.bin",
+   "count": 1,
+   "size": 5443497,
+   "sha": "692d10d8ee3233933b22285e442f95effed0df1389ad1040f86cc5807a9cc2a1"
+  },
+  {
+   "name": "StreamingAssets/Corps/063.bin",
+   "count": 1,
+   "size": 5576336,
+   "sha": "5bd3c93ecb8cc8d6e71a1704499f51706bba0d44258b34823aa436bf93a818f8"
+  },
+  {
+   "name": "StreamingAssets/Corps/064.bin",
+   "count": 1,
+   "size": 5930785,
+   "sha": "b277493643da6457862ca78694cad412c4b47243bce6be7e04198709160a7231"
+  },
+  {
+   "name": "StreamingAssets/Corps/065.bin",
+   "count": 1,
+   "size": 5031429,
+   "sha": "ee460f064e1ea7a1049b7bec7569fbc2aa0073c0432b343d525452a5bf81b947"
+  },
+  {
+   "name": "StreamingAssets/Corps/066.bin",
+   "count": 1,
+   "size": 4455958,
+   "sha": "4df8f9e0304ff4ec94cae68a644f08923ad3febcaeff7e5b457eef076dba0319"
+  },
+  {
+   "name": "StreamingAssets/Corps/067.bin",
+   "count": 1,
+   "size": 4965631,
+   "sha": "dd4119da7c2c43cf09010879fbe2b99bf26bce4541bd2753e32fe797250af32c"
+  },
+  {
+   "name": "StreamingAssets/Corps/068.bin",
+   "count": 1,
+   "size": 4896918,
+   "sha": "d6bc5f38c3912c6891fe777c94fb84bbdd070c0b686d4a2128c2967bf19a9074"
+  },
+  {
+   "name": "StreamingAssets/Corps/069.bin",
+   "count": 1,
+   "size": 4826420,
+   "sha": "a875eaf73507e7dabee01468fc61dfde408ab2bfdea5655a9236967506f8c5fe"
+  },
+  {
+   "name": "StreamingAssets/Corps/070.bin",
+   "count": 1,
+   "size": 4787370,
+   "sha": "571a08aaf79292655fbf3b746dcada361aac87d3bb1c3af2ba10d4fcca29d46d"
+  },
+  {
+   "name": "StreamingAssets/Corps/071.bin",
+   "count": 1,
+   "size": 4747528,
+   "sha": "41d96a4805cb3fb724d5d733f1550cb87b076639c4a5ad337bf4b264e7f64ba1"
+  },
+  {
+   "name": "StreamingAssets/Corps/072.bin",
+   "count": 1,
+   "size": 5496199,
+   "sha": "532beb0c35344b4fe06211d381763a6413953f10f81217ffdd395ca64b23b0be"
+  },
+  {
+   "name": "StreamingAssets/Corps/073.bin",
+   "count": 1,
+   "size": 5818991,
+   "sha": "51aa6c42d201e42601540564ad334466d775bc3efa149c35cf7798d7127fbfd9"
+  },
+  {
+   "name": "StreamingAssets/Corps/074.bin",
+   "count": 1,
+   "size": 5194289,
+   "sha": "5444e50c577de92601057de78ee8ccc3327aedba889309b77cdfc997670a8d20"
+  },
+  {
+   "name": "StreamingAssets/Corps/075.bin",
+   "count": 1,
+   "size": 4715193,
+   "sha": "f7f8ad139a08e285c7c6b3ab1c70c2e511a764ad5aa7f44e35d24d3a840ac432"
+  },
+  {
+   "name": "StreamingAssets/Corps/076.bin",
+   "count": 1,
+   "size": 4916462,
+   "sha": "15a10a8ec4d268456598b26eb4639e8425f71027370737abe4b83cb28a09013c"
+  },
+  {
+   "name": "StreamingAssets/Corps/Armityle.bin",
+   "count": 1,
+   "size": 4331778,
+   "sha": "18fd0f68b95be0edd90c16a31a943b80fb80d29461bc63fa2cf0054354dfdd93"
+  },
+  {
+   "name": "StreamingAssets/Corps/Avian.bin",
+   "count": 1,
+   "size": 5663282,
+   "sha": "aab14d0c7801290192f803ecc3a3824bce6408d2e61a7f0c7a95ba84d82d0a07"
+  },
+  {
+   "name": "StreamingAssets/Corps/Bubbleman.bin",
+   "count": 1,
+   "size": 5005559,
+   "sha": "1e164d2eab7c820a9dfc072aec38c165f941325cb15cb6387fe711889e53e6c6"
+  },
+  {
+   "name": "StreamingAssets/Corps/Burstinatrix.bin",
+   "count": 1,
+   "size": 4170065,
+   "sha": "ec81e4e6cb203cdad976f103e1fe810fb4b6f10614f045cd6b03442b97fe0ef2"
+  },
+  {
+   "name": "StreamingAssets/Corps/Buster_Blader.bin",
+   "count": 1,
+   "size": 6313278,
+   "sha": "4c3d0d57dac9462d8811e9d33f56a47784004a1cfbfdfcafd1c541c491a85402"
+  },
+  {
+   "name": "StreamingAssets/Corps/Castor.bin",
+   "count": 1,
+   "size": 4747152,
+   "sha": "762b965b774488ccc120d87b8ec843c5f79ba15c386619cc0de77fd2b7873de0"
+  },
+  {
+   "name": "StreamingAssets/Corps/Chaos_Sombre.bin",
+   "count": 1,
+   "size": 5321219,
+   "sha": "396824c985bf8a92455ce41c730a4c943608e22310934f7d7c01f9d54b58691c"
+  },
+  {
+   "name": "StreamingAssets/Corps/Coeur_farouche.bin",
+   "count": 1,
+   "size": 5007861,
+   "sha": "a06077d918e8b0dd9e0ecf5bed1eb212cef270ad1c3c880c9d78ddecaa5ff8b9"
+  },
+  {
+   "name": "StreamingAssets/Corps/Crane_invoque.bin",
+   "count": 1,
+   "size": 5191596,
+   "sha": "ccaf3927ae99045c1711175be1afcafa8d7b151e86a2b8cfa858a26562bb3256"
+  },
+  {
+   "name": "StreamingAssets/Corps/Dragon_a_cinq_tetes.bin",
+   "count": 1,
+   "size": 4031584,
+   "sha": "24dd3dbbc26f1ef0fccdd073622c9790d7c8c39bc52ce93b2af2988adaa3db31"
+  },
+  {
+   "name": "StreamingAssets/Corps/Dragon_a_trois_tetes.bin",
+   "count": 1,
+   "size": 3677643,
+   "sha": "1e0931af70b3f361ffa6a75399af67de4b416df69a95808fd82b6ccb46bd6251"
+  },
+  {
+   "name": "StreamingAssets/Corps/Eau.bin",
+   "count": 1,
+   "size": 3651446,
+   "sha": "054ab2a27b105ea2593886cd3db552e0d54da77f8f18c5f7a3f5ee19d610d069"
+  },
+  {
+   "name": "StreamingAssets/Corps/Foi.bin",
+   "count": 1,
+   "size": 4865391,
+   "sha": "d5b79f567a88e78915558a57991cc130ee39504f0757fbbeb3f18ba3ee7c6a9c"
+  },
+  {
+   "name": "StreamingAssets/Corps/Gardien_celtique_recycle.bin",
+   "count": 1,
+   "size": 5634779,
+   "sha": "505b881b687db917499ddc58d3b436aff29659c987c1dcd1b03eb643cf378e93"
+  },
+  {
+   "name": "StreamingAssets/Corps/Golem.bin",
+   "count": 1,
+   "size": 4751324,
+   "sha": "6e941c1c57973902162634cc346d3eb652c97823866b5be599abb4f2022d8714"
+  },
+  {
+   "name": "StreamingAssets/Corps/Gros_Oeil.bin",
+   "count": 1,
+   "size": 4522327,
+   "sha": "6ca64c7409183e4b58f819ce4ba0d02d663b4282f52c830315323ea52e36707d"
+  },
+  {
+   "name": "StreamingAssets/Corps/Guerrier_de_celerite.bin",
+   "count": 1,
+   "size": 4889607,
+   "sha": "3c75ae28e6256b1edbb95c1ac2dab908a753070b62e54a71bfb7ebf9e7838374"
+  },
+  {
+   "name": "StreamingAssets/Corps/Heros.bin",
+   "count": 1,
+   "size": 10695929,
+   "sha": "fe2bc0215c81b11a25d4a631dd10f083d32580175c0afb9432f0941587eee979"
+  },
+  {
+   "name": "StreamingAssets/Corps/Homme_oiseau_de_feu_variante_1.bin",
+   "count": 1,
+   "size": 5495417,
+   "sha": "07af50f2180ba7644f150df7dc4ff4d39c2a4e91923ef19f139df5ba70a3db3c"
+  },
+  {
+   "name": "StreamingAssets/Corps/Homme_oiseau_de_feu_variante_2.bin",
+   "count": 1,
+   "size": 4475070,
+   "sha": "ff84ff01727e9386e9ed70c3b352fd6ed56a4b40dd7412a9672d0aad704854dc"
+  },
+  {
+   "name": "StreamingAssets/Corps/Jinzo.bin",
+   "count": 1,
+   "size": 5402691,
+   "sha": "c9348c11d7374e1b0f536ad33bac4064ae1bdb17367086a780a7e7035163a6ea"
+  },
+  {
+   "name": "StreamingAssets/Corps/Luster.bin",
+   "count": 1,
+   "size": 3688381,
+   "sha": "5e1927c3c22f4e75975659029d0c674a2d9bf68014debe53237302d6509d3053"
+  },
+  {
+   "name": "StreamingAssets/Corps/Magicien_du_temps.bin",
+   "count": 1,
+   "size": 2630639,
+   "sha": "7782345b0b984a100a2b574fb36244b953e5d624887c3a68b618b8d660cee6ed"
+  },
+  {
+   "name": "StreamingAssets/Corps/Malediction_du_dragon.bin",
+   "count": 1,
+   "size": 3216931,
+   "sha": "fc99c6687e14c97d967976210d749e5a4834bf937070109cbe8d8f6f7295aeae"
+  },
+  {
+   "name": "StreamingAssets/Corps/Mille_Yeux.bin",
+   "count": 1,
+   "size": 3736288,
+   "sha": "c6534881ce55930901b4c2d1de9d3814bf6c9a2cfddd1421aeec7d01b22eda8c"
+  },
+  {
+   "name": "StreamingAssets/Corps/Numero70.bin",
+   "count": 1,
+   "size": 3189663,
+   "sha": "f32fc72bdd68d60a2771b4618c2a8c58817066983936c37d0dd52aeb48400284"
+  },
+  {
+   "name": "StreamingAssets/Corps/Ojama.bin",
+   "count": 1,
+   "size": 4046268,
+   "sha": "56ec6c46b7201be42ba3e5e4014dabd342545dbc5ff78f17b64eee496b881c6b"
+  },
+  {
+   "name": "StreamingAssets/Corps/Raviel.bin",
+   "count": 1,
+   "size": 4995437,
+   "sha": "7181d907390be438c2903aca0156480ddd198cbfd43511b972c2a579914665eb"
+  },
+  {
+   "name": "StreamingAssets/Corps/Robot_guerrier.bin",
+   "count": 1,
+   "size": 5097328,
+   "sha": "43c4b89bf0955a810e8a99c686534d2d105155557f6ea81dd71dbe39266ea1d2"
+  },
+  {
+   "name": "StreamingAssets/Corps/Rose_Noire.bin",
+   "count": 1,
+   "size": 3784927,
+   "sha": "759aeeb2dc2bdccede68c2600c219e8c96df97f616a7829b2a5cfefb566f9d94"
+  },
+  {
+   "name": "StreamingAssets/Corps/Sentinelle_au_grand_bouclier.bin",
+   "count": 1,
+   "size": 5655855,
+   "sha": "07fb361d230f11d7916745298945ef2640fcd5a2366c66d823f277701e08b53f"
+  },
+  {
+   "name": "StreamingAssets/Corps/Sparkman.bin",
+   "count": 1,
+   "size": 4964175,
+   "sha": "d53a52a28e17c6673cefa5fa5968afdd0c735b2c38b8fa5083b85639c945c245"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Armityle.png",
+   "count": 1,
+   "size": 116291,
+   "sha": "f73349e0d9282b2516b4a94431b4eb9d82ba18c93918399777a99e99483286ba"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Avian.png",
+   "count": 1,
+   "size": 147096,
+   "sha": "707be505793ad7e043e6fdb75f78a85b93050fc58a2827e63a21be2ea9df7798"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Bubbleman.png",
+   "count": 1,
+   "size": 124758,
+   "sha": "85ffc0428c576f6a462d96cc0baac1fec03d16ef565fe5d827f88a1affa4ef47"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Burstinatrix.png",
+   "count": 1,
+   "size": 69005,
+   "sha": "14d1bbcb4782583abe1624236f619fc40878e4bfd7c3be1f1512ea687698b9fd"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Buster_Blader.png",
+   "count": 1,
+   "size": 131027,
+   "sha": "30d375e790de8e797eea8bdecd26dd44369ab4cfc6f1fce5d8e9cc4887db4e7b"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Castor.png",
+   "count": 1,
+   "size": 129983,
+   "sha": "a2abe09f0dfaa652eaa193f6c79ae31d6f1d57fb67babf613236a82f99b0d79f"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Chaos_Sombre.png",
+   "count": 1,
+   "size": 95047,
+   "sha": "a17aa155ce93347fd25ed8637d5161859789470234fb48415fe76026a47e7205"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Coeur_farouche.png",
+   "count": 1,
+   "size": 83001,
+   "sha": "a65fa8b333cf0104a63d34d68663837130eb27acf5bc9f9429fa7fb77198f307"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Crane_invoque.png",
+   "count": 1,
+   "size": 165197,
+   "sha": "d37560f1d8dc7d8c4c020896742569b6775ba0a28d536e7f85e3cedcba3d7bec"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Dragon_a_cinq_tetes.png",
+   "count": 1,
+   "size": 112802,
+   "sha": "c5c253a7d267da715379a8653b19ae1efebcda355c65b11703dc7e679809d8bd"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Dragon_a_trois_tetes.png",
+   "count": 1,
+   "size": 125500,
+   "sha": "f99feb5df255cd6ce3d38e883e56a031ca1e1155da27f5c09285a5053f9c80dd"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Eau.png",
+   "count": 1,
+   "size": 85997,
+   "sha": "5fc13aa06ac36c84f338cbc302eb53cbc659bcf43eb75c52daad1a1d4cf0da7e"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Foi.png",
+   "count": 1,
+   "size": 84248,
+   "sha": "1b353a516de8dccdb56328fe13ba1c97f351a9da834e1226c4e797b4e5247908"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Gardien_celtique_recycle.png",
+   "count": 1,
+   "size": 105273,
+   "sha": "b98c5d65e36254ed94cc2ef5eb843cfa19a2ccd438e7a6576fcfd081b46b62d2"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Golem.png",
+   "count": 1,
+   "size": 135046,
+   "sha": "116a0e8fb2b0922758284fe0e2e74e51dd3bf903cb81f12db1f6d55269ff1682"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Gros_Oeil.png",
+   "count": 1,
+   "size": 145412,
+   "sha": "72a9e7ed4253f806d4a1c5e55fb26fd86bf8beecee54050be374a7f008c5a129"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Guerrier_de_celerite.png",
+   "count": 1,
+   "size": 126040,
+   "sha": "7ff0b795d3d98e88176d309a821fad0af42d0e4995111f344a7d89abea225ef3"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Homme_oiseau_de_feu_variante_1.png",
+   "count": 1,
+   "size": 150306,
+   "sha": "51d5063af2fedbf03a3c761233955646127ccdbecde3ac3b92c377aadefe88dd"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Homme_oiseau_de_feu_variante_2.png",
+   "count": 1,
+   "size": 147892,
+   "sha": "616b8445a2a712550fc4635d24a4d884816077cb8598d7d961a34b0a22ee57c1"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Jinzo.png",
+   "count": 1,
+   "size": 81425,
+   "sha": "301416049810783838787c7631bcf7de0e802ab074ab1ab582aa858f15ee79ae"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Luster.png",
+   "count": 1,
+   "size": 98848,
+   "sha": "741fc3a96c78284b89f5cb976de6fe30dd27203ab151a09c6c0d7547e42a1c27"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Magicien_du_temps.png",
+   "count": 1,
+   "size": 143379,
+   "sha": "a4db7d656be1ef51880b447ed822cb474bd4f12957179f8578cfd8462e3d5b84"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Malediction_du_dragon.png",
+   "count": 1,
+   "size": 83575,
+   "sha": "17852761ed4df44162546b8d640a62756659d0a4efc5ab0fea00163277bb35e3"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Mille_Yeux.png",
+   "count": 1,
+   "size": 111724,
+   "sha": "6c5eb7a3d701dc4378fc061402bd87caca8e1dd1dd341b5be94288b7fe6de7af"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Numero70.png",
+   "count": 1,
+   "size": 91816,
+   "sha": "5e5ed8b3834204dfb5c770e32675fb7dae4edfbfc5dde8f59c985b492a0e6db8"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Ojama.png",
+   "count": 1,
+   "size": 115767,
+   "sha": "4c0911166f968e20511c40990c245862a55e2007e3991aff5acfd4c4ae5307a7"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Raviel.png",
+   "count": 1,
+   "size": 151532,
+   "sha": "48cc34e793bc666688870baa067c7d03279b35368386ed78fada149033e207c9"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Robot_guerrier.png",
+   "count": 1,
+   "size": 133495,
+   "sha": "5cf114e2d500c140e84ebd6ed18710c7a39e4582562d2282e7e8aef5e7ba3398"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Rose_Noire.png",
+   "count": 1,
+   "size": 105515,
+   "sha": "63d01cfd1e0a7c24852522fa60fa583343d251e370a0746ec44d059bcc0250ec"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Sentinelle_au_grand_bouclier.png",
+   "count": 1,
+   "size": 131738,
+   "sha": "3191cb090cbe301fe7ef42116bf1acb0a4f1d7d1106f41558d8da524f7b96d62"
+  },
+  {
+   "name": "StreamingAssets/Portraits/Sparkman.png",
+   "count": 1,
+   "size": 86808,
+   "sha": "3665dbcd41ef1a42fcfbb26650dec6648fc588ca1c75a23d8666b9ca09a7df68"
+  },
+  {
+   "name": "StreamingAssets/index.json",
+   "count": 1,
+   "size": 12223,
+   "sha": "903b7f7991aeda794df1f50339b68f79e73fd1da3a6c1e2a9c4ada3d159d4e2c"
+  },
+  {
+   "name": "index.html",
+   "count": 1,
+   "size": 1652,
+   "sha": "c6f79c7d3f46d2e13826c0160f77bf4fac41d36cac2e06c00e8f628162c019b9"
+  },
+  {
+   "name": "port.css",
+   "count": 1,
+   "size": 2529,
+   "sha": "b0ccbcc2f51ac7ea089622fd65f58259d71b5806b713fe80fd3a009932a32f1d"
+  },
+  {
+   "name": "port.js",
+   "count": 1,
+   "size": 2875,
+   "sha": "d5b4255c38f54ca82dc861775f6fdcf76f25d4e7e4b6a884340c4aecd7338eaf"
+  },
+  {
+   "name": "rive.webp",
+   "count": 1,
+   "size": 165164,
+   "sha": "1870e7b6033e820bc0bbac4849c0f63970fe32a7a2063f36eedb0abf80d527c9"
+  },
+  {
+   "name": "sceau.svg",
+   "count": 1,
+   "size": 281,
+   "sha": "7475922d6920aadb34fcdde5f3fb4720fd3b857b0e3c49ba9e39b9fb2ba56dae"
+  }
+ ],
+ "base": "Build/rive-edeb02cbcc4b1d83"
+}

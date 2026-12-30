@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060d1a">
+<meta name="description" content="Parcours huit mondes et défie les duellistes de Millennium Chronicles. Un jeu de fan indépendant, gratuit et jouable sur navigateur.">
+<title>Millennium Chronicles · Les huit rives</title>
+<link rel="preload" href="rive.webp" as="image">
+<link rel="stylesheet" href="port.css">
+<link rel="icon" href="sceau.svg">
+</head>
+<body>
+<main id="ecran">
+<canvas id="jeu" tabindex="-1" aria-label="Millennium Chronicles, zone de jeu"></canvas>
+<section id="accueil">
+<header><img width="40" height="40" src="sceau.svg" alt=""> LES HUIT RIVES</header>
+<div id="ouverture">
+<h1>Millennium<span>Chronicles</span></h1>
+<p>Explore huit mondes, choisis ton compagnon et défie les duellistes sur chaque rive.</p>
+<button id="go">Jouer gratuitement <b aria-hidden="true">❯</b></button>
+<div id="info">Sur navigateur · Sans installation</div>
+</div>
+<footer>Version de test <i></i> Projet de fan indépendant</footer>
+</section>
+<section id="attente" hidden>
+<div><div id="phase" role="status">Préparation du jeu…</div>
+<progress id="jauge" value="0" max="1"></progress><button id="retour" hidden>Réessayer</button></div>
+</section>
+<button id="grand" aria-label="Plein écran" title="Plein écran" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+</main>
+<script src="port.js"></script>
+</body></html>

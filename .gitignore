@@ -1,26 +1,3 @@
-node_modules
 dist/
-.env
-.env.*
-!.env.example
 .vercel/
-test-results/
-playwright-report/
 .DS_Store
-*.log
-*.tsbuildinfo
-
-# Preuves locales expurgées de la mission V6
-!docs/evidence/v6/*.log
-
-!docs/evidence/v61/*.log
-
-!docs/evidence/daily/*.log
-
-# Preuves locales de la refonte de l’atlas Le Futur
-!docs/evidence/future-atlas/*.log
-
-.sitegoat-dist/
-test-results-sitegoat/
-test-results-sitegoat-real/
-test-results-*/

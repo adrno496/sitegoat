@@ -1,1 +1,0 @@
-Captures locales, égalité du texte, copie simulée et sélection : PASS
