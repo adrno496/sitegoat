@@ -1,28 +1,28 @@
 {
  "files": [
   {
-   "name": "Build/rive-edeb02cbcc4b1d83.data",
+   "name": "Build/rive-0854f93d56cc504e.data",
    "count": 6,
-   "size": 173781044,
-   "sha": "4236eef7547408d9ecee4644a597855a047fbaef05c37b10a89a41f2c3b2c4d2"
+   "size": 173789496,
+   "sha": "0f791558e54a102a04005dbb0d650b6de5e7c6cdcf183387973373cdc719ed07"
   },
   {
-   "name": "Build/rive-edeb02cbcc4b1d83.framework.js",
+   "name": "Build/rive-0854f93d56cc504e.framework.js",
    "count": 1,
    "size": 345993,
    "sha": "73d5112eef506b70193dab45992d88b254879dd92937ff59efb60875e3f25796"
   },
   {
-   "name": "Build/rive-edeb02cbcc4b1d83.loader.js",
+   "name": "Build/rive-0854f93d56cc504e.loader.js",
    "count": 1,
    "size": 28192,
-   "sha": "657bc782ab56168af3ebcf43616531c56d3681e55e5d73bcc2e324d653f54017"
+   "sha": "f7450b30432742660af2ea80290b9123c470cbbdb523cf8f411218f74ea56f48"
   },
   {
-   "name": "Build/rive-edeb02cbcc4b1d83.wasm",
+   "name": "Build/rive-0854f93d56cc504e.wasm",
    "count": 2,
-   "size": 39963754,
-   "sha": "dfc7f80a1a01740ddeadaa30eae8dab3861fec20a2a85634c9443cdeac80224f"
+   "size": 39986777,
+   "sha": "004092ae17536bd221e879f7e03d2d46a84b621049aa3ef4d9e21146de22df92"
   },
   {
    "name": "StreamingAssets/Corps/038.bin",
@@ -673,5 +673,5 @@
    "sha": "7475922d6920aadb34fcdde5f3fb4720fd3b857b0e3c49ba9e39b9fb2ba56dae"
   }
  ],
- "base": "Build/rive-edeb02cbcc4b1d83"
+ "base": "Build/rive-0854f93d56cc504e"
 }
